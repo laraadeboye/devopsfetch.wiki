@@ -16,3 +16,6 @@ tail -f /var/log/devopsfetch.log
 2024-07-23 14:36:12 - Installation completed.
 ```
 
+### Conclusion
+DevOpsFetch simplifies server monitoring by providing easy access to essential system information. With comprehensive logging and a modular approach, it ensures that all relevant data is collected and presented efficiently. For more detailed usage instructions, refer to the help command or this documentation.
+
