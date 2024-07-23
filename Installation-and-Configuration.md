@@ -35,4 +35,5 @@ After installation, DevOpsFetch is configured to run as a systemd service. You c
 - Start the service: `sudo systemctl start devopsfetch`
 - Stop the service: `sudo systemctl stop devopsfetch`
 - Enable the service to start on boot: `sudo systemctl enable devopsfetch`
--Check status: `sudo systemctl status devopsfetch`
+- Check status: `sudo systemctl status devopsfetch`
+- View logs: `sudo journalctl -u devopsfetch.service -b`
