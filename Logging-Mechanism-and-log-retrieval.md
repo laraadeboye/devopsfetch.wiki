@@ -1,5 +1,5 @@
+### The logging overview 
 DevOpsFetch uses a logging mechanism to keep track of its operations. Logs are stored in `/var/log/devopsfetch.log` and rotated daily. Each log entry includes a timestamp and a message detailing the operation performed or any issues encountered.
-
 
 
 ### Retrieving Logs
@@ -18,8 +18,9 @@ tail -f /var/log/devopsfetch.log
 2024-07-23 14:36:12 - Installation completed.
 ```
 
-### The logging mechanism and how to retrieve logs.
-The logging is handled by logrotate and it is configured in the following section of the devopsfetch.sh script:
+### The log rotation
+The log rotation is handled by logrotate and it is configured in the following section of the devopsfetch.sh script:
+
 ```sh
 cat << EOF > /etc/logrotate.d/devopsfetch
 /var/log/devopsfetch.log {
@@ -72,7 +73,7 @@ In summary, this configuration:
 This ensures that the log file is regularly rotated, compressed, and maintained, while also ensuring that the new log file has the correct permissions and ownership.
 
 
-To view
+
 
 
 ### Conclusion
